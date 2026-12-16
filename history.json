@@ -6741,7 +6741,42 @@
     "rb": "12:02"
    }
   ],
-  "obl": [],
-  "oblApprox": true
+  "obl": [
+   {
+    "a": 708,
+    "b": 722,
+    "ca": false,
+    "cb": false,
+    "ra": "11:48",
+    "rb": "12:02"
+   }
+  ],
+  "oblApprox": false
+ },
+ {
+  "key": "2026-12-16",
+  "dow": "Середа",
+  "date": "16 грудня",
+  "city": [
+   {
+    "a": 799,
+    "b": 834,
+    "ca": false,
+    "cb": false,
+    "ra": "13:19",
+    "rb": "13:54"
+   }
+  ],
+  "obl": [
+   {
+    "a": 798,
+    "b": 833,
+    "ca": false,
+    "cb": false,
+    "ra": "13:18",
+    "rb": "13:53"
+   }
+  ],
+  "oblApprox": false
  }
 ]
